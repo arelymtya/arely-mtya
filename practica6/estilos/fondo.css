@@ -1,0 +1,62 @@
+body{
+	background: url(../img/gravel.webp);
+ font-family: verdana;	
+}
+
+div{
+	background:white;
+	width: 70%;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius:20px;
+	border: 1px solid gray;
+
+}
+
+/*centrar titulo y justificar
+parrafos en cajaprincipal*/
+
+.cajaprincipal h2{
+	text-align: center;
+}
+
+.cajaprincipal p{
+	text-align: justify;
+}
+
+/*centrar todo el texto
+de cajafinal*/ 
+
+.cajafinal{
+	text-align: center;
+
+}
+.cajafinal p{
+	text-align: center;
+}
+
+
+div:hover{
+	background:  black;
+	color: white;
+	border: 1px solid white;
+}
+.boton-regresar {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #6a040f;    /* Tu color guinda */
+    color: white !important;      /* Fuerza a que el texto sea blanco */
+    text-decoration: none;        /* Quita el subrayado feo */
+    font-weight: bold;
+    border-radius: 20px;          /* Botón redondeado */
+    margin: 25px auto;            /* Le da espacio arriba y abajo */
+    font-family: Arial, sans-serif;
+    transition: background-color 0.2s ease;
+}
+
+.boton-regresar:hover {
+    background-color: #ddb892;    /* Café claro al pasar el mouse */
+    color: #6a040f !important;    /* Letras guindas */
+}
+
+
